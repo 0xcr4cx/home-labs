@@ -47,7 +47,8 @@ However, pinging Kali Linux from Windows was successful.
 
 This demonstrated that the two machines were connected to the same internal network, although Windows firewall rules were restricting certain incoming traffic.
 
-*Screenshot: Successful ping test from Windows to Kali Linux.*
+<img width="1074" height="901" alt="image" src="https://github.com/user-attachments/assets/72c06945-4524-4e79-8401-d0e13c0912e7" />
+
 
 ## 4. Windows Firewall Configuration
 
@@ -57,7 +58,8 @@ This allowed the Kali Linux machine to communicate with Windows services without
 
 **Security consideration:** Disabling the firewall is strictly for controlled lab experimentation. In a real production environment, firewall rules should be configured to allow only the required traffic rather than disabling the firewall entirely.
 
-*Screenshot: Windows Defender Firewall configuration.*
+<img width="1074" height="901" alt="image" src="https://github.com/user-attachments/assets/3fae660b-1706-4ea6-b1ea-c10972f5c40b" />
+
 
 ## 5. Network Reconnaissance Using Nmap
 
@@ -69,17 +71,12 @@ The purpose of this scan was to identify exposed network services and understand
 
 The scan identified the following open ports:
 
-| Port | Service | Description |
-|---|---|---|
-| 135 | MSRPC | Microsoft Remote Procedure Call |
-| 139 | NetBIOS-SSN | NetBIOS Session Service |
-| 445 | SMB | Server Message Block |
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d9ae4cb1-c6f7-4b0c-87d0-c9821df7fc23" />
+
 
 These ports are commonly associated with Windows networking and file-sharing functionality.
 
 Identifying exposed services is an important part of network reconnaissance because it helps security analysts understand the attack surface of a machine.
-
-*Screenshot: Nmap scan results.*
 
 ## 6. Next Steps
 
