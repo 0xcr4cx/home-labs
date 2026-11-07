@@ -1,4 +1,4 @@
-# SOC Home Lab – Building a Security Monitoring Environment
+# SOC Home Lab – Generating Telemetries
 
 ## 1. Project Overview
 
@@ -78,13 +78,6 @@ These ports are commonly associated with Windows networking and file-sharing fun
 
 Identifying exposed services is an important part of network reconnaissance because it helps security analysts understand the attack surface of a machine.
 
-## 6. Next Steps
+## 6. Exploiting Windows using msfvenom
 
-The next stage of the lab will involve:
 
-- Exploring Metasploit Framework.
-- Simulating controlled attacks against the Windows machine.
-- Generating security events and telemetry.
-- Observing the resulting activity on the Windows machine.
-- Collecting and analysing logs.
-- Developing detection rules for suspicious activity.
