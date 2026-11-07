@@ -14,7 +14,7 @@ The lab will simulate real-world attack scenarios to understand how security eve
 |---|---|
 | Oracle VirtualBox | Virtualisation platform |
 | Windows 10 Pro | Target machine |
-| Kali Linux Purple | Security testing and attack simulation |
+| Kali Linux | Security testing and attack simulation |
 
 ## 2. Setting Up the Virtual Environment
 
@@ -22,7 +22,7 @@ After installing the required components, I created an isolated internal network
 
 **Network name:** `intnet-lab`
 
-I assigned this internal network to both the Windows 10 Pro virtual machine and the Kali Linux Purple virtual machine.
+I assigned this internal network to both the Windows 10 Pro virtual machine and the Kali Linux virtual machine.
 
 This allows both virtual machines to communicate within an isolated network environment without exposing the lab directly to an external network.
 
@@ -31,10 +31,11 @@ This allows both virtual machines to communicate within an isolated network envi
 | Machine | IP address |
 |---|---|
 | Windows 10 Pro | `192.168.20.10` |
-| Kali Linux Purple | `192.168.20.11` |
+| Kali Linux | `192.168.20.11` |
 | Subnet mask | `255.255.255.0` |
 
-*Screenshot: VirtualBox internal network configuration.*
+<img width="1066" height="662" alt="image" src="https://github.com/user-attachments/assets/24b17e37-78d2-4cf7-8df6-6360fdf48adb" />
+
 
 ## 3. Network Connectivity Verification
 
