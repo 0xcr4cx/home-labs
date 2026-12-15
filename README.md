@@ -17,6 +17,7 @@ Hands-on SOC practice labs documenting my journey from beginner to advanced Blue
 | 2 | SOC Automation Project | [`02-soc-automation/`](./02-soc-automation/) | Planned |
 | 3 | SOAR EDR Project | [`03-soar-edr/`](./03-soar-edr/) | Planned |
 | 4 | Building the Ultimate Cybersecurity Lab | [`04-ultimate-cybersecurity-lab/`](./04-ultimate-cybersecurity-lab/) | Planned |
+| 5 | Suricata IDS Lab | [`05-suricata-ids-lab/`](./05-suricata-ids-lab/) | Completed |
 
 ---
 
@@ -111,6 +112,24 @@ Bring everything together in one segmented lab for attack, defence and monitorin
 _Write-up coming soon._
 
 **Tools used:** _To be added_
+
+**What I learned:** _To be added_
+
+---
+
+### 5. Suricata IDS Lab
+
+**Location:** [`05-suricata-ids-lab/`](./05-suricata-ids-lab/)
+
+A hands-on deployment of Suricata IDS on Ubuntu Server to monitor live network traffic and detect reconnaissance.
+
+**What it covers**
+
+- Installing and configuring Suricata on Ubuntu Server
+- Setting up, updating and writing custom detection rules
+- Detecting ping and Nmap scan activity in the logs
+
+**Tools used:** Suricata, Nmap, Ubuntu Server
 
 **What I learned:** _To be added_
 
