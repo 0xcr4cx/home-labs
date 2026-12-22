@@ -18,6 +18,7 @@ Hands-on SOC practice labs documenting my journey from beginner to advanced Blue
 | 3 | SOAR EDR Project | [`03-soar-edr/`](./03-soar-edr/) | Planned |
 | 4 | Building the Ultimate Cybersecurity Lab | [`04-ultimate-cybersecurity-lab/`](./04-ultimate-cybersecurity-lab/) | Planned |
 | 5 | Suricata IDS Lab | [`05-suricata-ids-lab/`](./05-suricata-ids-lab/) | Completed |
+| 6 | Azure XDR Lab | [`06-azure-xdr-lab/`](./06-azure-xdr-lab/) | In progress |
 
 ---
 
@@ -130,6 +131,24 @@ A hands-on deployment of Suricata IDS on Ubuntu Server to monitor live network t
 - Detecting ping and Nmap scan activity in the logs
 
 **Tools used:** Suricata, Nmap, Ubuntu Server
+
+**What I learned:** _To be added_
+
+---
+
+### 6. Azure XDR Lab
+
+**Location:** [`06-azure-xdr-lab/`](./06-azure-xdr-lab/)
+
+A cloud lab in Microsoft Azure, building towards Microsoft Defender XDR and Microsoft Sentinel.
+
+**Done so far**
+
+- Microsoft 365 E5 trial and an admin account in Entra ID
+- A Windows Server 2022 VM in Azure, with auto-shutdown
+- Connected over RDP and found successful (4624) and failed (4625) logons in the Security log
+
+**Tools used:** Microsoft Azure, Microsoft Entra ID, Remmina, Windows Event Viewer
 
 **What I learned:** _To be added_
 
