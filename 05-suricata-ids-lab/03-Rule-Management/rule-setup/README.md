@@ -5,7 +5,7 @@ All Suricata rules are stored in the following directory.
 
 `/etc/suricata/rules/`
 to list all the available rules use `ls`.
-<img width="866" height="629" alt="image" src="https://github.com/user-attachments/assets/195cab38-d308-44b6-af5e-0c1e5e57681b" />
+<img width="866" height="629" alt="image" src="screenshot-01.png" />
 
 #### 2. Rule view 
 To view the specific rule use 
@@ -20,25 +20,25 @@ Suricata is instructed which rules to load via the configuration file
 
 ##### vars 
 Locate the section called **vars**.
-<img width="866" height="629" alt="image" src="https://github.com/user-attachments/assets/286fa122-4456-4dfe-b23a-119cb81893ed" />
+<img width="866" height="629" alt="image" src="screenshot-02.png" />
 As I have put my ubantu server ip - 192.168.1.4, you can put yours here.
 
 
 ##### af-packet
 verify your network network interface using `ifconfig`
-<img width="866" height="629" alt="image" src="https://github.com/user-attachments/assets/b62ad710-6afb-49dc-ad7b-571a9f4a1df0" />
+<img width="866" height="629" alt="image" src="screenshot-03.png" />
 
 now configure your interface accordingly 
-<img width="866" height="629" alt="image" src="https://github.com/user-attachments/assets/df166045-5f97-4080-ac7d-8dd3b790b48d" />
+<img width="866" height="629" alt="image" src="screenshot-04.png" />
 
 ##### pcap
 same as af-packet 
-<img width="866" height="629" alt="image" src="https://github.com/user-attachments/assets/cb15406d-7c34-4a7b-9b49-084787b278e1" />
+<img width="866" height="629" alt="image" src="screenshot-05.png" />
 
 ##### comminity-id
 configure that from `false` to `true`.
-<img width="866" height="629" alt="image" src="https://github.com/user-attachments/assets/f77a8444-ff2f-43e9-b4be-f4323e7e25a6" />
+<img width="866" height="629" alt="image" src="screenshot-06.png" />
 
 
 ##### default rule path
-<img width="866" height="629" alt="image" src="https://github.com/user-attachments/assets/fac12ce5-6aa7-4661-8c78-c3922eabafa6" />
+<img width="866" height="629" alt="image" src="screenshot-07.png" />
