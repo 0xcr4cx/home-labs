@@ -22,6 +22,3 @@ shows up. Each part is added here once I have actually done it.
 - Victim VM: Windows Server 2022 Datacenter: Azure Edition
 - Access: RDP from Linux with Remmina
 
-## Contents
-- [Tenant setup](./01-Tenant-Setup/README.md)
-- [Azure VM deployment](./02-Azure-VM-Deployment/README.md)
