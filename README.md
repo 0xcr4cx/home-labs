@@ -140,15 +140,18 @@ A hands-on deployment of Suricata IDS on Ubuntu Server to monitor live network t
 
 **Location:** [`06-azure-xdr-lab/`](./06-azure-xdr-lab/)
 
-A cloud lab in Microsoft Azure, building towards Microsoft Defender XDR and Microsoft Sentinel.
+A cloud lab in Microsoft Azure using Microsoft Defender XDR and Microsoft Sentinel.
 
 **Done so far**
 
 - Microsoft 365 E5 trial and an admin account in Entra ID
 - A Windows Server 2022 VM in Azure, with auto-shutdown
 - Connected over RDP and found successful (4624) and failed (4625) logons in the Security log
+- Sent VM, Defender XDR and Entra ID logs to Microsoft Sentinel
+- Onboarded the VM to Defender for Endpoint and investigated the incident from a detection test
+- Wrote a brute force detection rule for failed logons
 
-**Tools used:** Microsoft Azure, Microsoft Entra ID, Remmina, Windows Event Viewer
+**Tools used:** Microsoft Azure, Microsoft Sentinel, Microsoft Defender XDR, Microsoft Entra ID, KQL, Remmina, Windows Event Viewer
 
 **What I learned:** _To be added_
 

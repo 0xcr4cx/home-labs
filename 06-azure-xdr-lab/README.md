@@ -21,4 +21,22 @@ shows up. Each part is added here once I have actually done it.
 - Tenant: Microsoft 365 E5 trial
 - Victim VM: Windows Server 2022 Datacenter: Azure Edition
 - Access: RDP from Linux with Remmina
+- SIEM and XDR: Microsoft Sentinel and Microsoft Defender XDR
 
+## Contents
+
+| Part | What it covers |
+|---|---|
+| [01 Tenant Setup](./01-Tenant-Setup/) | Microsoft 365 E5 trial and admin account |
+| [02 Azure VM Deployment](./02-Azure-VM-Deployment/) | Windows VM, RDP and logon events |
+| [03 Sentinel Data Collection](./03-Sentinel-Data-Collection/) | Sending VM and Defender logs to Sentinel |
+| [04 Defender for Endpoint](./04-Defender-for-Endpoint/) | Onboarding the VM and running a detection test |
+| [05 Incident Investigation](./05-Incident-Investigation/) | Investigating the incident from the test |
+| [06 Entra ID Logs](./06-Entra-ID-Logs/) | Sign-in logs and failed sign-ins |
+| [07 Detection Rule](./07-Detection-Rule/) | Limiting RDP and writing a brute force rule |
+
+## Next
+- Test the brute force rule and investigate the alert
+- Practise response actions and simple automation
+
+Emails, IP addresses and IDs are blacked out in the screenshots.
