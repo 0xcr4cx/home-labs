@@ -149,7 +149,7 @@ A cloud lab in Microsoft Azure using Microsoft Defender XDR and Microsoft Sentin
 - Connected over RDP and found successful (4624) and failed (4625) logons in the Security log
 - Sent VM, Defender XDR and Entra ID logs to Microsoft Sentinel
 - Onboarded the VM to Defender for Endpoint and investigated the incident from a detection test
-- Wrote a brute force detection rule for failed logons
+- Wrote a brute force detection rule for failed logons, tested it and investigated the alert
 
 **Tools used:** Microsoft Azure, Microsoft Sentinel, Microsoft Defender XDR, Microsoft Entra ID, KQL, Remmina, Windows Event Viewer
 

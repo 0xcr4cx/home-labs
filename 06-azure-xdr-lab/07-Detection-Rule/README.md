@@ -31,4 +31,4 @@ SecurityEvent
 
 ## Next
 
-The rule has not been tested yet. Next I will make failed RDP logons on purpose and investigate the alert.
+I tested the rule in [Brute Force Test](../08-Brute-Force-Test/).

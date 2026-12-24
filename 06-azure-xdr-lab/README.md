@@ -34,9 +34,9 @@ shows up. Each part is added here once I have actually done it.
 | [05 Incident Investigation](./05-Incident-Investigation/) | Investigating the incident from the test |
 | [06 Entra ID Logs](./06-Entra-ID-Logs/) | Sign-in logs and failed sign-ins |
 | [07 Detection Rule](./07-Detection-Rule/) | Limiting RDP and writing a brute force rule |
+| [08 Brute Force Test](./08-Brute-Force-Test/) | Testing the rule and investigating the alert |
 
 ## Next
-- Test the brute force rule and investigate the alert
 - Practise response actions and simple automation
 
 ## Notes
