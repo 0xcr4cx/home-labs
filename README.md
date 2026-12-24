@@ -161,3 +161,9 @@ A cloud lab in Microsoft Azure using Microsoft Defender XDR and Microsoft Sentin
 ## Disclaimer
 
 These labs are for education only. All attack simulations are run in isolated environments on systems I own or am authorised to test.
+
+## Copyright
+
+Copyright (c) 2026 Mazen Khan. All rights reserved.
+
+You are welcome to read and link to this work. Please do not copy or republish my write-ups, screenshots or diagrams without my permission.
