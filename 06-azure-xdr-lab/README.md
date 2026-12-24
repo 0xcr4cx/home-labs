@@ -9,6 +9,12 @@ The plan is to onboard Azure VMs to Microsoft Defender XDR, send their logs to
 Microsoft Sentinel, then attack my own machines and work out how each step
 shows up. Each part is added here once I have actually done it.
 
+## Lab diagram
+
+![Lab diagram showing the four phases: setup, telemetry, attack and detect, response](./lab-diagram.png)
+
+Phases 1 to 3 are done. Phase 4 is planned.
+
 ## Objectives
 - Set up a Microsoft 365 E5 tenant and an Azure subscription
 - Deploy a Windows victim VM in Azure
