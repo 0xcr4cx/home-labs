@@ -12,7 +12,6 @@ Sentinel, attacked it myself, investigated the alerts and practised the response
 
 ![Lab diagram showing the four phases: setup, telemetry, attack and detect, response](./lab-diagram.png)
 
-All four phases are done.
 
 ## Objectives
 - Set up a Microsoft 365 E5 tenant and an Azure subscription
