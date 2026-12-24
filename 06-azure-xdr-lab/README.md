@@ -2,18 +2,17 @@
 
 [Back to all projects](../README.md)
 
-**Status:** In progress
+**Status:** Completed
 
 This project documents my build of a cloud security lab in Microsoft Azure.
-The plan is to onboard Azure VMs to Microsoft Defender XDR, send their logs to
-Microsoft Sentinel, then attack my own machines and work out how each step
-shows up. Each part is added here once I have actually done it.
+I onboarded a Windows VM to Microsoft Defender XDR, sent its logs to Microsoft
+Sentinel, attacked it myself, investigated the alerts and practised the response.
 
 ## Lab diagram
 
 ![Lab diagram showing the four phases: setup, telemetry, attack and detect, response](./lab-diagram.png)
 
-Phases 1 to 3 are done. Phase 4 is planned.
+All four phases are done.
 
 ## Objectives
 - Set up a Microsoft 365 E5 tenant and an Azure subscription
@@ -21,6 +20,7 @@ Phases 1 to 3 are done. Phase 4 is planned.
 - Onboard the VM to Microsoft Defender for Endpoint / Defender XDR
 - Connect Defender XDR to Microsoft Sentinel
 - Simulate attacks on my own VM and investigate them in Defender and Sentinel
+- Isolate and release the VM as a response action
 
 ## Environment
 - Cloud: Microsoft Azure (Sweden Central)
@@ -41,9 +41,7 @@ Phases 1 to 3 are done. Phase 4 is planned.
 | [06 Entra ID Logs](./06-Entra-ID-Logs/) | Sign-in logs and failed sign-ins |
 | [07 Detection Rule](./07-Detection-Rule/) | Limiting RDP and writing a brute force rule |
 | [08 Brute Force Test](./08-Brute-Force-Test/) | Testing the rule and investigating the alert |
-
-## Next
-- Practise response actions and simple automation
+| [09 Response](./09-Response/) | Isolating and releasing the VM |
 
 ## Notes
 - I used AI to help write the KQL queries as I am still learning KQL.

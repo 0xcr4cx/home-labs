@@ -18,7 +18,7 @@ SOC labs I build and test myself. Each project has its own folder and write-up.
 | 3 | SOAR EDR Project | [`03-soar-edr/`](./03-soar-edr/) | Planned |
 | 4 | Building the Ultimate Cybersecurity Lab | [`04-ultimate-cybersecurity-lab/`](./04-ultimate-cybersecurity-lab/) | Planned |
 | 5 | Suricata IDS Lab | [`05-suricata-ids-lab/`](./05-suricata-ids-lab/) | Completed |
-| 6 | Azure XDR Lab | [`06-azure-xdr-lab/`](./06-azure-xdr-lab/) | In progress |
+| 6 | Azure XDR Lab | [`06-azure-xdr-lab/`](./06-azure-xdr-lab/) | Completed |
 
 ---
 
@@ -142,7 +142,7 @@ A hands-on deployment of Suricata IDS on Ubuntu Server to monitor live network t
 
 A cloud lab in Microsoft Azure using Microsoft Defender XDR and Microsoft Sentinel.
 
-**Done so far**
+**What it covers**
 
 - Microsoft 365 E5 trial and an admin account in Entra ID
 - A Windows Server 2022 VM in Azure, with auto-shutdown
@@ -150,6 +150,7 @@ A cloud lab in Microsoft Azure using Microsoft Defender XDR and Microsoft Sentin
 - Sent VM, Defender XDR and Entra ID logs to Microsoft Sentinel
 - Onboarded the VM to Defender for Endpoint and investigated the incident from a detection test
 - Wrote a brute force detection rule for failed logons, tested it and investigated the alert
+- Isolated the VM from Defender, confirmed it worked, then released it
 
 **Tools used:** Microsoft Azure, Microsoft Sentinel, Microsoft Defender XDR, Microsoft Entra ID, KQL, Remmina, Windows Event Viewer
 
