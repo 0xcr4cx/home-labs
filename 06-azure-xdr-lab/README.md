@@ -40,5 +40,5 @@ shows up. Each part is added here once I have actually done it.
 - Practise response actions and simple automation
 
 ## Notes
-- I used AI to help write the KQL queries, as I am still learning KQL.
+- I used AI to help write the KQL queries as I am still learning KQL.
 - Emails, IP addresses and IDs are blacked out in the screenshots.
