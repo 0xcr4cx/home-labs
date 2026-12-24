@@ -39,4 +39,6 @@ shows up. Each part is added here once I have actually done it.
 - Test the brute force rule and investigate the alert
 - Practise response actions and simple automation
 
-Emails, IP addresses and IDs are blacked out in the screenshots.
+## Notes
+- I used AI to help write the KQL queries, as I am still learning KQL.
+- Emails, IP addresses and IDs are blacked out in the screenshots.
