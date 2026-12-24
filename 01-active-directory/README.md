@@ -2,8 +2,34 @@
 
 [Back to all projects](../README.md)
 
-**Status:** Completed
+**Status:** Planned
 
-This project has its own repository: [ad-splunk-soc-lab](https://github.com/0xcr4cx/ad-splunk-soc-lab)
+## Overview
 
-It covers a Windows domain that sends logs to Splunk, and a brute force attack found in those logs.
+Build a small Windows domain and watch what happens inside it.
+
+## Planned goals
+
+- Set up a domain controller, users, groups and a domain-joined Windows client
+- Collect Windows and Sysmon logs in a SIEM
+- Simulate common attacks, such as password brute forcing, and find them in the logs
+
+## Architecture
+
+_Add a network diagram here._
+
+## Tools used
+
+_To be added_
+
+## Setup steps
+
+_To be added_
+
+## Results and screenshots
+
+_To be added_
+
+## What I learned
+
+_To be added_
