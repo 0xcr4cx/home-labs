@@ -1,6 +1,6 @@
 # Home Labs
 
-Hands-on SOC practice labs documenting my journey from beginner to advanced Blue Team operations. Each project has its own folder with its own write-up.
+SOC labs I build and test myself. Each project has its own folder and write-up.
 
 ## What this repo covers
 
